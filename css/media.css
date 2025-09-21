@@ -1,0 +1,29 @@
+@media (max-width: 767px) {
+      .offer {
+        min-width: 70vw;
+        font-size: 16px;
+      }
+    }
+
+    @media (min-width: 768px) and (max-width: 1023px) {
+      .offer {
+        min-width: 40vw;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .offer {
+        min-width: 22vw;
+      }
+    }
+
+    /* The key animation moves content left by 50% (half its total width) */
+    @keyframes scroll-left {
+      0% {
+        transform: translateX(0);
+      }
+
+      100% {
+        transform: translateX(calc(-50%));
+      }
+    }

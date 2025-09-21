@@ -1,0 +1,93 @@
+html body{
+    background-color: #191919;
+}
+.end-85{
+    left: 85%;
+}
+button:focus,
+input{
+    outline: 0 !important;
+    border: 0 !important;
+}
+.logo::after{
+    content: '\f0c9';
+    left: 15%;
+    top: 35px;
+    font-family: FontAwesome;
+    position: absolute;
+    color: #fff;
+}
+.logo:hover::after{
+    content: '\f00d';
+    font-family: FontAwesome;
+}
+.dropdown-toggler .Dropdown-menu{
+    backdrop-filter: blur;
+    border-radius: 12px;
+    margin-top: 1rem;
+    display: none;
+    position: absolute;
+    transition: all 0.5s ease;
+    z-index: 99;
+}
+.dropdown-toggler:hover .Dropdown-menu{
+    display: block;
+}
+.dropdown-toggler-profile .Dropdown-menu-profile{
+    backdrop-filter: blur(16px);
+    border-radius: 12px;
+    margin-top: 1rem;
+    display: none;
+    right: 10%;
+    position: absolute;
+    transition: all 0.5s ease;
+    z-index: 99;
+}
+.dropdown-toggler-profile:hover .Dropdown-menu-profile{
+    display: block;
+}
+.banner img{
+    width: 130px;
+}
+
+.marquee-wrapper {
+    width: 100%;
+    overflow: hidden;
+    padding: 10px 0;
+    /* border: 1px solid #ccc; */
+}
+
+.marquee-content {
+    display: flex;
+    gap: 20px;
+    /* The total width will be double of original set, so width: max-content to fit all */
+    width: max-content;
+    animation: scroll-left 20s linear infinite;
+}
+
+.offer {
+    flex: 0 0 auto;
+    /* background: #e0e0e0; */
+    padding: 15px 25px;
+    border-radius: 8px;
+    font-size: 18px;
+    white-space: nowrap;
+    user-select: none;
+
+}
+.bank-offer img{
+    width: 300px;
+}
+.exclusively img{
+    width: 150px;
+}
+footer{
+    background-color: #1D1D1D;
+}
+footer ul li{
+    font-size: 14px;
+    color: #fff;
+}
+footer ul li:hover{
+    color: #12DAA8;
+}
