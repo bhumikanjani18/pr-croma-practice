@@ -4,15 +4,13 @@ html body{
 .end-85{
     left: 85%;
 }
-button:focus,
-input{
-    outline: 0 !important;
-    border: 0 !important;
+.top-10{
+    top: 7%;
 }
 .logo::after{
     content: '\f0c9';
-    left: 15%;
-    top: 35px;
+    padding: 0 10px;
+    top: 25px;
     font-family: FontAwesome;
     position: absolute;
     color: #fff;
@@ -22,7 +20,6 @@ input{
     font-family: FontAwesome;
 }
 .dropdown-toggler .Dropdown-menu{
-    backdrop-filter: blur;
     border-radius: 12px;
     margin-top: 1rem;
     display: none;
@@ -31,19 +28,6 @@ input{
     z-index: 99;
 }
 .dropdown-toggler:hover .Dropdown-menu{
-    display: block;
-}
-.dropdown-toggler-profile .Dropdown-menu-profile{
-    backdrop-filter: blur(16px);
-    border-radius: 12px;
-    margin-top: 1rem;
-    display: none;
-    right: 10%;
-    position: absolute;
-    transition: all 0.5s ease;
-    z-index: 99;
-}
-.dropdown-toggler-profile:hover .Dropdown-menu-profile{
     display: block;
 }
 .banner img{
@@ -67,7 +51,6 @@ input{
 
 .offer {
     flex: 0 0 auto;
-    /* background: #e0e0e0; */
     padding: 15px 25px;
     border-radius: 8px;
     font-size: 18px;
@@ -88,6 +71,7 @@ footer ul li{
     font-size: 14px;
     color: #fff;
 }
-footer ul li:hover{
+footer ul li:hover,
+.fa-heart:hover{
     color: #12DAA8;
 }

@@ -73,26 +73,25 @@
                 </div>
 
 
-                <div class="input-group ms-5" style="width: 30%;">
+                <div class="input-group ms-5 d-none d-lg-flex" style="width: 30%;">
                     <input type="text" class="form-control" placeholder="What are you looking for?">
                     <span class="input-group-text" id="inputGroup-sizing-default"><i
                             class="fa-solid fa-magnifying-glass"></i></span>
                 </div>
-                <div class="ms-auto flex-nowrap">
+                <div class="ms-auto">
                     <!-- Button trigger modal -->
-                    <button type="button" class="btn text-white" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                    <button type="button" class="btn text-white" data-bs-toggle="modal"
+                        data-bs-target="#location-modal">
                         <i class="fa-solid fa-location-dot fs-5"></i>
                         <span style="font-size: 12px;">Mumbai,400049</span>
                         <i class="fa-solid fa-pencil" style="font-size: 10px;"></i>
                     </button>
 
                     <!-- Modal -->
-                    <div class="modal fade text-center" id="exampleModal" tabindex="-1">
+                    <div class="modal text-center" id="location-modal" tabindex="-1">
                         <div class="modal-dialog">
                             <div class="modal-content">
                                 <div class="modal-body bg-black text-white">
-                                    <button type="button" class="btn-close text-white" data-bs-dismiss="modal">
-                                    </button>
                                     <h3 class="text-uppercase">Select your Location</h3>
                                     <p>To Check Products & Delivery Options available at <br> your location</p>
                                     <input type="text"
@@ -105,12 +104,14 @@
                                     <p class="p-2 w-100 border border-2 rounded-3 my-2 fw-bold"><a
                                             href="javascript:void(0)" class="nav-link text-center">Sign in to select
                                             address</a></p>
-                                    <button type="button"
-                                        class="btn btn-success w-100 my-3 text-black">Continue</button>
+                                    <button type="button" class="btn btn-success w-100 my-3 text-black">
+                                        Continue
+                                    </button>
                                 </div>
                             </div>
                         </div>
                     </div>
+                    <i class="fa-solid fa-user text-white pt-1 mt-1"></i>
                     <button type="button" class="btn position-relative">
                         <i class="fa-solid fa-cart-shopping text-white"></i>
                         <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-success">
@@ -118,42 +119,13 @@
                             <span class="visually-hidden">unread messages</span>
                         </span>
                     </button>
-                    <div class="profile dropdown-toggler-profile">
-                        <i class="fa-solid fa-user text-white"></i>
-                        <div class="profile-ul Dropdown-menu-profile w-25">
-                            <ul class="list-unstyled py-3 px-5 text-white m-0" style="background-color: #353535;">
-                                <li>
-                                    <a href="javascript:void(0)"
-                                        class="nav-link border-bottom border-2 border-white py-3">
-                                        <i class="fa-solid fa-crown fs-5"></i>
-                                        <span class="text-white px-1">Exclusive at croma</span>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="javascript:void(0)"
-                                        class="nav-link border-bottom border-2 border-white py-3">
-                                        <i class="fa-solid fa-trophy fs-5"></i>
-                                        <span class="text-white px-1">Top Brands</span>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="javascript:void(0)"
-                                        class="nav-link border-bottom border-2 border-white py-3">
-                                        <i class="fa-solid fa-store fs-5"></i>
-                                        <span class="text-white px-1">Croma Store Locator</span>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="javascript:void(0)"
-                                        class="nav-link border-bottom border-2 border-white py-3">
-                                        <i class="fa-solid fa-gift fs-5"></i>
-                                        <span class="text-white px-1">Gift Card</span>
-                                    </a>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
                 </div>
+            </div>
+
+            <div class="input-group d-flex d-lg-none w-50">
+                <input type="text" class="form-control">
+                <span class="input-group-text" id="inputGroup-sizing-default"><i
+                        class="fa-solid fa-magnifying-glass"></i></span>
             </div>
         </div>
     </header>
@@ -209,15 +181,15 @@
                     <div class="carousel-inner">
                         <div class="carousel-item active">
                             <div class="row justify-content-center">
-                                <img src="./images/hero-1.png" alt="" class=" d-block">
-                                <img src="./images/hero-2.png" alt="" class=" d-block">
-                                <img src="./images/hero-3.png" alt="" class=" d-block">
-                                <img src="./images/hero-4.png" alt="" class=" d-block">
-                                <img src="./images/hero-5.png" alt="" class=" d-block">
-                                <img src="./images/hero-6.png" alt="" class=" d-block">
-                                <img src="./images/hero-8.png" alt="" class=" d-block">
-                                <img src="./images/hero-9.png" alt="" class=" d-block">
-                                <img src="./images/hero-10.png" alt="" class=" d-block">
+                                <img src="./images/hero-1.png" alt="" class="d-block">
+                                <img src="./images/hero-2.png" alt="" class="d-block">
+                                <img src="./images/hero-3.png" alt="" class="d-block">
+                                <img src="./images/hero-4.png" alt="" class="d-none d-md-block">
+                                <img src="./images/hero-5.png" alt="" class="d-none d-md-block">
+                                <img src="./images/hero-6.png" alt="" class="d-none d-lg-block">
+                                <img src="./images/hero-8.png" alt="" class="d-none d-xl-block">
+                                <img src="./images/hero-9.png" alt="" class="d-none d-xl-block">
+                                <img src="./images/hero-10.png" alt="" class="d-none d-xl-block">
                             </div>
                         </div>
                         <div class="carousel-item">
@@ -225,12 +197,12 @@
                                 <img src="./images/hero-12.png" alt="" class=" d-block">
                                 <img src="./images/hero-13.png" alt="" class=" d-block">
                                 <img src="./images/hero-14.png" alt="" class=" d-block">
-                                <img src="./images/hero-15.png" alt="" class=" d-block">
-                                <img src="./images/hero-16.png" alt="" class=" d-block">
-                                <img src="./images/hero-17.png" alt="" class=" d-block">
-                                <img src="./images/hero-18.png" alt="" class=" d-block">
-                                <img src="./images/hero-19.png" alt="" class=" d-block">
-                                <img src="./images/hero-20.png" alt="" class=" d-block">
+                                <img src="./images/hero-15.png" alt="" class=" d-none d-md-block">
+                                <img src="./images/hero-16.png" alt="" class=" d-none d-md-block">
+                                <img src="./images/hero-17.png" alt="" class="d-none d-lg-block">
+                                <img src="./images/hero-18.png" alt="" class="d-none d-xl-block">
+                                <img src="./images/hero-19.png" alt="" class="d-none d-xl-block">
+                                <img src="./images/hero-20.png" alt="" class="d-none d-xl-block">
                             </div>
                         </div>
 
@@ -290,22 +262,22 @@
             <div class="container">
                 <p class="h4 py-2 text-white">Latest Launches</p>
                 <div class="row">
-                    <div class="col-lg-3">
+                    <div class="col-6 col-lg-3">
                         <img src="./images/launch-1.jpg" alt="" class="w-100 d-block p-1 rounded-5">
                     </div>
-                    <div class="col-lg-3">
+                    <div class="col-6 col-lg-3">
                         <img src="./images/launch-2.jpg" alt="" class="w-100 d-block p-1 rounded-5">
                     </div>
-                    <div class="col-lg-3">
+                    <div class="col-6 col-lg-3">
                         <img src="./images/launch-3.jpg" alt="" class="w-100 d-block p-1 rounded-5">
                     </div>
-                    <div class="col-lg-3">
+                    <div class="col-6 col-lg-3">
                         <img src="./images/launch-4.jpg" alt="" class="w-100 d-block p-1 rounded-5">
                     </div>
-                    <div class="col-lg-6">
+                    <div class="col-6">
                         <img src="./images/launch-5.png" alt="" class="w-100 d-block py-3">
                     </div>
-                    <div class="col-lg-6">
+                    <div class="col-6">
                         <img src="./images/launch-6.png" alt="" class="w-100 d-block py-3">
                     </div>
                 </div>
@@ -326,24 +298,24 @@
                 <div class="hot">
                     <p class="h4 py-2 text-white">What's Hot</p>
                     <div class="row">
-                        <div class="col-lg-3">
+                        <div class="col-6 col-md-4 col-lg-3">
                             <img src="./images/hot-1.jpg" alt="" class="w-100 d-block rounded-4">
                         </div>
-                        <div class="col-lg-3">
+                        <div class="col-6 col-md-4 col-lg-3">
                             <img src="./images/hot-2.jpg" alt="" class="w-100 d-block rounded-4">
                         </div>
-                        <div class="col-lg-3">
-                            <img src="./images/hot-3.jpg" alt="" class="w-100 d-block rounded-4">
+                        <div class="col-md-4 col-lg-3">
+                            <img src="./images/hot-3.jpg" alt="" class="w-100 d-none d-md-block rounded-4">
                         </div>
                         <div class="col-lg-3">
-                            <img src="./images/hot-4.jpg" alt="" class="w-100 d-block rounded-4">
+                            <img src="./images/hot-4.jpg" alt="" class="w-100 d-none d-lg-block rounded-4">
                         </div>
                     </div>
                 </div>
                 <div class="exclusive py-5">
                     <div class="row">
-                        <div class="col-lg-3">
-                            <div class="card bg-black p-4">
+                        <div class="col-12 col-sm-6 col-lg-3">
+                            <div class="card bg-black p-4 my-2">
                                 <img src="./images/exclusive-1.png" alt="" class="w-100 d-block position-relative">
                                 <div class="position-absolute end-85 fs-5 text-white">
                                     <i class="fa-regular fa-heart"></i>
@@ -361,8 +333,8 @@
                                 </p>
                             </div>
                         </div>
-                        <div class="col-lg-3">
-                            <div class="card bg-black p-4">
+                        <div class="col-12 col-sm-6 col-lg-3">
+                            <div class="card bg-black p-4 my-2">
                                 <img src="./images/exclusive-2.png" alt="" class="w-100 d-block position-relative">
                                 <div class="position-absolute end-85 fs-5 text-white">
                                     <i class="fa-regular fa-heart"></i>
@@ -381,9 +353,9 @@
                             </div>
                         </div>
                         <div class="col-lg-3">
-                            <div class="card bg-black p-4">
+                            <div class="d-none d-lg-block card bg-black p-4 my-2">
                                 <img src="./images/exclusive-3.png" alt="" class="w-100 d-block position-relative">
-                                <div class="position-absolute end-85 fs-5 text-white">
+                                <div class="position-absolute end-85 top-10 fs-5 text-white">
                                     <i class="fa-regular fa-heart"></i>
                                 </div>
                                 <p class="fs-5 fw-medium text-white">Croma 81.28cm(32 inch) HD Ready LED TV with...</p>
@@ -400,9 +372,9 @@
                             </div>
                         </div>
                         <div class="col-lg-3">
-                            <div class="card bg-black p-4">
+                            <div class="d-none d-lg-block card bg-black p-4 my-2">
                                 <img src="./images/exclusive-4.png" alt="" class="w-100 d-block position-relative">
-                                <div class="position-absolute end-85 fs-5 text-white">
+                                <div class="position-absolute end-85 top-10 fs-5 text-white">
                                     <i class="fa-regular fa-heart"></i>
                                 </div>
                                 <p class="fs-5 fw-medium text-white">Croma 81.28cm(32 inch) HD Ready LED TV with...</p>
@@ -429,10 +401,10 @@
             <div class="container">
                 <p class="h4 py-2 text-white">Deals on Croma Appliances</p>
                 <div class="row">
-                    <div class="col-lg-6">
+                    <div class="col-12 my-3 my-lg-0 col-lg-6">
                         <img src="./images/appliances-1.jpeg" alt="" class="w-100 d-block rounded-4">
                     </div>
-                    <div class="col-lg-6">
+                    <div class="col-12 my-3 my-lg-0 col-lg-6">
                         <img src="./images/appliances-2.jpeg" alt="" class="w-100 d-block rounded-4">
                     </div>
                 </div>
@@ -444,17 +416,17 @@
             <div class="container">
                 <p class="h4 py-2 text-white">Deals Of The Day</p>
                 <div class="row">
-                    <div class="col-lg-3">
+                    <div class="col-6 col-md-4 col-lg-3">
                         <img src="./images/deal-1.jpg" alt="" class="w-100 d-block rounded-4">
                     </div>
-                    <div class="col-lg-3">
+                    <div class="col-6 col-md-4 col-lg-3">
                         <img src="./images/deal-2.jpg" alt="" class="w-100 d-block rounded-4">
                     </div>
-                    <div class="col-lg-3">
-                        <img src="./images/deal-3.jpg" alt="" class="w-100 d-block rounded-4">
+                    <div class="col-md-4 col-lg-3">
+                        <img src="./images/deal-3.jpg" alt="" class="w-100 d-none d-md-block rounded-4">
                     </div>
                     <div class="col-lg-3">
-                        <img src="./images/deal-4.jpg" alt="" class="w-100 d-block rounded-4">
+                        <img src="./images/deal-4.jpg" alt="" class="w-100 d-none d-lg-block rounded-4">
                     </div>
                 </div>
             </div>
@@ -481,22 +453,20 @@
             <div class="container">
                 <p class="h4 text-white py-4">Exclusively Curated For You</p>
                 <div class="row">
-                    <div class="col-lg-7">
-                        <div class="row">
-                            <img src="./images/collection-1.png" alt="" class="d-block">
-                            <img src="./images/collection-2.png" alt="" class="d-block">
-                            <img src="./images/collection-3.png" alt="" class="d-block">
-                            <img src="./images/collection-4.png" alt="" class="d-block">
-                            <img src="./images/collection-5.png" alt="" class="d-block">
-                        </div>
+                    <div class="col-12 g-0">
+                        <img src="./images/collection-1.png" alt="">
+                        <img src="./images/collection-2.png" alt="">
+                        <img src="./images/collection-3.png" alt="">
+                        <img src="./images/collection-4.png" alt="">
+                        <img src="./images/collection-5.png" alt="">
                     </div>
                 </div>
 
                 <div class="row pt-5">
-                    <div class="col-lg-6">
+                    <div class="col-12 my-3 col-lg-6">
                         <img src="./images/gift-1.jpeg" alt="" class="w-100 d-block rounded-3">
                     </div>
-                    <div class="col-lg-6">
+                    <div class="col-12 my-3 col-lg-6">
                         <img src="./images/gift-2.jpeg" alt="" class="w-100 d-block rounded-3">
                     </div>
                 </div>
@@ -509,77 +479,74 @@
                 <div class="brands">
                     <div id="brand-carousel" class="carousel slide" data-bs-ride="carousel">
                         <div class="carousel-indicators position-absolute top-100">
-                            <button type="button" data-bs-target="#brand-carousel" data-bs-slide-to="0" class="active"
-                                aria-current="true" aria-label="First slide"></button>
-                            <button type="button" data-bs-target="#brand-carousel" data-bs-slide-to="1"
-                                aria-label="Second slide"></button>
-                            <button type="button" data-bs-target="#brand-carousel" data-bs-slide-to="2"
-                                aria-label="Third slide"></button>
-                            <button type="button" data-bs-target="#brand-carousel" data-bs-slide-to="3"
-                                aria-label="Fourth slide"></button>
+                            <button type="button" data-bs-target="#brand-carousel" data-bs-slide-to="0"
+                                class="active"></button>
+                            <button type="button" data-bs-target="#brand-carousel" data-bs-slide-to="1"></button>
+                            <button type="button" data-bs-target="#brand-carousel" data-bs-slide-to="2"></button>
+                            <button type="button" data-bs-target="#brand-carousel" data-bs-slide-to="3"></button>
                         </div>
                         <div class="carousel-inner">
                             <div class="carousel-item active">
                                 <div class="row">
-                                    <div class="col-lg-3">
+                                    <div class="col-6 col-md-4 col-lg-3">
                                         <img src="./images/croma-1.png" alt="" class="w-100 d-block rounded-4">
                                     </div>
-                                    <div class="col-lg-3">
+                                    <div class="col-6 col-md-4 col-lg-3">
                                         <img src="./images/croma-2.png" alt="" class="w-100 d-block rounded-4">
                                     </div>
-                                    <div class="col-lg-3">
-                                        <img src="./images/croma-3.png" alt="" class="w-100 d-block rounded-4">
+                                    <div class="col-md-4 col-lg-3">
+                                        <img src="./images/croma-3.png" alt="" class="w-100 d-none d-md-block rounded-4">
                                     </div>
                                     <div class="col-lg-3">
-                                        <img src="./images/croma-4.png" alt="" class="w-100 d-block rounded-4">
+                                        <img src="./images/croma-4.png" alt="" class="w-100 d-none d-lg-block rounded-4">
                                     </div>
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="row">
-                                    <div class="col-lg-3">
+                                    <div class="col-6 col-md-4 col-lg-3">
                                         <img src="./images/croma-5.png" alt="" class="w-100 d-block rounded-4">
                                     </div>
-                                    <div class="col-lg-3">
+                                    <div class="col-6 col-md-4 col-lg-3">
                                         <img src="./images/croma-6.png" alt="" class="w-100 d-block rounded-4">
                                     </div>
-                                    <div class="col-lg-3">
-                                        <img src="./images/croma-7.png" alt="" class="w-100 d-block rounded-4">
+                                    <div class="col-md-4 col-lg-3">
+                                        <img src="./images/croma-7.png" alt="" class="w-100 d-none d-md-block rounded-4">
                                     </div>
                                     <div class="col-lg-3">
-                                        <img src="./images/croma-8.png" alt="" class="w-100 d-block rounded-4">
+                                        <img src="./images/croma-8.png" alt="" class="w-100 d-none d-lg-block rounded-4">
                                     </div>
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="row">
-                                    <div class="col-lg-3">
+                                    <div class="col-6 col-md-4 col-lg-3">
                                         <img src="./images/croma-9.png" alt="" class="w-100 d-block rounded-4">
                                     </div>
-                                    <div class="col-lg-3">
+                                    <div class="col-6 col-md-4 col-lg-3">
                                         <img src="./images/croma-10.png" alt="" class="w-100 d-block rounded-4">
                                     </div>
-                                    <div class="col-lg-3">
-                                        <img src="./images/croma-11.png" alt="" class="w-100 d-block rounded-4">
+                                    <div class="col-md-4 col-lg-3">
+                                        <img src="./images/croma-11.png" alt="" class="w-100 d-none d-md-block rounded-4">
                                     </div>
                                     <div class="col-lg-3">
-                                        <img src="./images/croma-12.png" alt="" class="w-100 d-block rounded-4">
+                                        <img src="./images/croma-12.png" alt="" class="w-100 d-none d-lg-block rounded-4">
                                     </div>
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="row">
-                                    <div class="col-lg-3">
+                                    <div class="col-6 col-md-4 col-lg-3">
                                         <img src="./images/croma-13.png" alt="" class="w-100 d-block rounded-4">
                                     </div>
-                                    <div class="col-lg-3">
+                                    <div class="col-6 col-md-4 col-lg-3">
                                         <img src="./images/croma-14.png" alt="" class="w-100 d-block rounded-4">
                                     </div>
-                                    <div class="col-lg-3">
-                                        <img src="./images/croma-15.png" alt="" class="w-100 d-block rounded-4">
+                                    <div class="col-md-4 col-lg-3">
+                                        <img src="./images/croma-15.png" alt="" class="w-100 d-none d-md-block rounded-4">
                                     </div>
-                                    <div class="col-lg-3">
-                                        <img src="./images/croma-1.png" alt="" class="w-100 d-block rounded-4">
+                                    <div class="col-md-4 col-lg-3">
+                                        <img src="./images/croma-1.png" alt="" class="w-100 d-none d-lg-block rounded-4">
                                     </div>
                                 </div>
                             </div>
@@ -591,8 +558,8 @@
                             <button class="carousel-control-next" type="button" data-bs-target="#brand-carousel"
                                 data-bs-slide="next">
                                 <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                                <span class="visually-hidden">Next</span>
-                            </button> -->
+                                <span class="visually-hidden">Next</span> -->
+                            </button>
                         </div>
 
                     </div>
@@ -606,23 +573,29 @@
     <footer class="py-5">
         <div class="container">
             <div class="row">
-                <div class="col-lg-4">
+                <div class="col-12 col-sm-6 col-lg-4">
                     <p class="text-uppercase fw-medium mb-0 text-white">connect with us</p>
                     <div class="input-group flex-nowrap w-75">
                         <input type="text" class="form-control" placeholder="Enter Email ID">
-                        <span class="input-group-text" id="addon-wrapping"><i class="fa-solid fa-arrow-right"></i></span>
+                        <span class="input-group-text" id="addon-wrapping"><i
+                                class="fa-solid fa-arrow-right"></i></span>
                     </div>
                     <ul class="d-flex list-unstyled my-2">
-                        <li><a href="javascript:void(0)" class="nav-link mx-1 px-3 py-2 fs-5 text-white"><i class="fa-brands fa-youtube"></i></a></li>
-                        <li><a href="javascript:void(0)" class="nav-link mx-1 px-3 py-2 fs-5 text-white"><i class="fa-brands fa-facebook-f"></i></a></li>
-                        <li><a href="javascript:void(0)" class="nav-link mx-1 px-3 py-2 fs-5 text-white"><i class="fa-brands fa-square-instagram"></i></a></li>
-                        <li><a href="javascript:void(0)" class="nav-link mx-1 px-3 py-2 fs-5 text-white"><i class="fa-brands fa-linkedin-in"></i></a></li>
-                        <li><a href="javascript:void(0)" class="nav-link mx-1 px-3 py-2 fs-5 text-white"><i class="fa-brands fa-twitter"></i></a></li>
+                        <li><a href="javascript:void(0)" class="nav-link mx-1 px-3 py-2 fs-5 text-white"><i
+                                    class="fa-brands fa-youtube"></i></a></li>
+                        <li><a href="javascript:void(0)" class="nav-link mx-1 px-3 py-2 fs-5 text-white"><i
+                                    class="fa-brands fa-facebook-f"></i></a></li>
+                        <li><a href="javascript:void(0)" class="nav-link mx-1 px-3 py-2 fs-5 text-white"><i
+                                    class="fa-brands fa-square-instagram"></i></a></li>
+                        <li><a href="javascript:void(0)" class="nav-link mx-1 px-3 py-2 fs-5 text-white"><i
+                                    class="fa-brands fa-linkedin-in"></i></a></li>
+                        <li><a href="javascript:void(0)" class="nav-link mx-1 px-3 py-2 fs-5 text-white"><i
+                                    class="fa-brands fa-twitter"></i></a></li>
                     </ul>
                     <p class="text-white py-4">© Copyright 2025 Croma. All rights <br> reserved</p>
                 </div>
 
-                <div class="col-lg-4">
+                <div class="col-12 col-sm-6 col-lg-4">
                     <div class="row">
                         <div class="col-6">
                             <p class="fw-bold text-uppercase mb-0 text-white">Useful Links</p>
@@ -630,47 +603,47 @@
                                 <li>
                                     <a href="javascript:void(0)" class="nav-link fw-medium pb-2">
                                         About Croma
-                                </a>
+                                    </a>
                                 </li>
                                 <li>
                                     <a href="javascript:void(0)" class="nav-link fw-medium py-2">
                                         Help & Support
-                                </a>
+                                    </a>
                                 </li>
                                 <li>
                                     <a href="javascript:void(0)" class="nav-link fw-medium py-2">
                                         FAQs
-                                </a>
+                                    </a>
                                 </li>
                                 <li>
                                     <a href="javascript:void(0)" class="nav-link fw-medium py-2">
                                         Buying Guide
-                                </a>
+                                    </a>
                                 </li>
                                 <li>
                                     <a href="javascript:void(0)" class="nav-link fw-medium py-2">
                                         Return Policy
-                                </a>
+                                    </a>
                                 </li>
                                 <li>
                                     <a href="javascript:void(0)" class="nav-link fw-medium py-2">
                                         B2B Orders
-                                </a>
+                                    </a>
                                 </li>
                                 <li>
                                     <a href="javascript:void(0)" class="nav-link fw-medium py-2">
                                         Store Locators
-                                </a>
+                                    </a>
                                 </li>
                                 <li>
                                     <a href="javascript:void(0)" class="nav-link fw-medium py-2">
                                         E-Waste
-                                </a>
+                                    </a>
                                 </li>
                                 <li>
                                     <a href="javascript:void(0)" class="nav-link fw-medium py-2">
                                         Franchise Opportunity
-                                </a>
+                                    </a>
                                 </li>
                             </ul>
                         </div>
@@ -679,48 +652,48 @@
                                 <li>
                                     <a href="javascript:void(0)" class="nav-link fw-medium py-2">
                                         Site Map
-                                </a>
+                                    </a>
                                 </li>
                                 <li>
                                     <a href="javascript:void(0)" class="nav-link fw-medium py-2">
                                         Careers At Croma
-                                </a>
+                                    </a>
                                 </li>
                                 <li>
                                     <a href="javascript:void(0)" class="nav-link fw-medium py-2">
                                         Terms Of Use
-                                </a>
+                                    </a>
                                 </li>
                                 <li>
                                     <a href="javascript:void(0)" class="nav-link fw-medium py-2">
                                         Disclaimer
-                                </a>
+                                    </a>
                                 </li>
                                 <li>
                                     <a href="javascript:void(0)" class="nav-link fw-medium py-2">
                                         Privacy Policy
-                                </a>
+                                    </a>
                                 </li>
                                 <li>
                                     <a href="javascript:void(0)" class="nav-link fw-medium py-2">
                                         Unboxed
-                                </a>
+                                    </a>
                                 </li>
                                 <li>
                                     <a href="javascript:void(0)" class="nav-link fw-medium py-2">
                                         Gift Card
-                                </a>
+                                    </a>
                                 </li>
                                 <li><a href="javascript:void(0)" class="nav-link fw-medium py-2">
-                                    Croma E-Star
-                                </a>
+                                        Croma E-Star
+                                    </a>
                                 </li>
                             </ul>
                         </div>
                     </div>
                 </div>
-                
-                <div class="col-lg-4">
+
+                <div class="d-none d-lg-flex col-lg-4">
                     <div class="row">
                         <div class="col-6">
                             <p class="fw-bold text-uppercase mb-0 text-white">Products</p>
@@ -728,37 +701,37 @@
                                 <li>
                                     <a href="javascript:void(0)" class="nav-link fw-medium pb-2">
                                         Televison & <br> Accessories
-                                </a>
+                                    </a>
                                 </li>
                                 <li>
                                     <a href="javascript:void(0)" class="nav-link fw-medium py-2">
                                         Home Appliances
-                                </a>
+                                    </a>
                                 </li>
                                 <li>
                                     <a href="javascript:void(0)" class="nav-link fw-medium py-2">
                                         Phones & Wearables
-                                </a>
+                                    </a>
                                 </li>
                                 <li>
                                     <a href="javascript:void(0)" class="nav-link fw-medium py-2">
                                         Computers & Tablets
-                                </a>
+                                    </a>
                                 </li>
                                 <li>
                                     <a href="javascript:void(0)" class="nav-link fw-medium py-2">
-                                        Kitchen Appliances 
-                                </a>
+                                        Kitchen Appliances
+                                    </a>
                                 </li>
                                 <li>
                                     <a href="javascript:void(0)" class="nav-link fw-medium py-2">
                                         Audio & Video
-                                </a>
+                                    </a>
                                 </li>
                                 <li>
                                     <a href="javascript:void(0)" class="nav-link fw-medium py-2">
                                         Health & Fitness
-                                </a>
+                                    </a>
                                 </li>
                             </ul>
                         </div>
@@ -766,33 +739,33 @@
                             <ul class="list-unstyled">
                                 <li>
                                     <a href="javascript:void(0)" class="nav-link fw-medium py-2">
-                                        Grooming & Personal <br> Care 
-                                </a>
+                                        Grooming & Personal <br> Care
+                                    </a>
                                 </li>
                                 <li>
                                     <a href="javascript:void(0)" class="nav-link fw-medium py-2">
                                         Cameras & <br> Accessories
-                                </a>
+                                    </a>
                                 </li>
                                 <li>
                                     <a href="javascript:void(0)" class="nav-link fw-medium py-2">
                                         Smart Devices
-                                </a>
+                                    </a>
                                 </li>
                                 <li>
                                     <a href="javascript:void(0)" class="nav-link fw-medium py-2">
                                         Gaming
-                                </a>
+                                    </a>
                                 </li>
                                 <li>
                                     <a href="javascript:void(0)" class="nav-link fw-medium py-2">
                                         Accessories
-                                </a>
+                                    </a>
                                 </li>
                                 <li>
                                     <a href="javascript:void(0)" class="nav-link fw-medium py-2">
                                         Top Brands
-                                </a>
+                                    </a>
                                 </li>
                             </ul>
                         </div>
